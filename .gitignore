@@ -1,0 +1,11 @@
+out/
+__pycache__/
+*.o
+TRCC
+HP Files
+hpsys
+hpf
+t.html
+*.png
+!images/*.png
+.DS_Store
