@@ -6,6 +6,10 @@
 
 Made for my [HP Pavilion 24-r031a Hackintosh](https://github.com/StephenFromAccounting/HP-Pavilion-24-r031a-Hackintosh) with a Realtek RTL8822BE.
 
+**On my menu bar:** the arrow, Wi-Fi, sound and the Show Desktop strip at the far right are TRCC. The Control Centre icon opens its popup.
+
+![TRCC in my menu bar](images/menu-bar.png)
+
 <p>
 <img src="images/trcc.jpg" width="332" alt="The TRCC popup with Wi-Fi, Bluetooth, sound and display">
 <img src="images/trcc-wifi.jpg" width="320" alt="The Wi-Fi window">
